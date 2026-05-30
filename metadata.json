@@ -1,0 +1,6 @@
+{
+  "name": "African Tech Hub",
+  "description": "A high-converting enterprise technology software company with solutions for Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
